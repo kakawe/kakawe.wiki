@@ -1,4 +1,4 @@
-# Creación Splas Screen
+# Creación Splash Screen
 
 - Creamos el splash screen de la aplicación y lo implementamos.
 
