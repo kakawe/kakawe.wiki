@@ -12,4 +12,6 @@ Cada usuario puede participar en tantas comunidades como quiera o estás solo en
 
 Al principio del proyecto teniamos bastante claro como queriamos diseñar y desarrollar la aplicación aunque nos encontramos con problemas de tiempo a la hora de desarrollar el proyecto.
 
--# Launcher.
+# Launcher
+
+<a href="http://ibb.co/m0HdvH"><img src="http://preview.ibb.co/krqyvH/logo_kakawe_transparencia.png" alt="logo_kakawe_transparencia" border="0"></a>
