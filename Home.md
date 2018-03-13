@@ -15,3 +15,7 @@ Al principio del proyecto teniamos bastante claro como queriamos diseñar y desa
 # Launcher
 
 <a href="http://ibb.co/m0HdvH"><img src="http://preview.ibb.co/krqyvH/logo_kakawe_transparencia.png" alt="logo_kakawe_transparencia" border="0"></a>
+
+# Video Promocional
+
+https://www.youtube.com/watch?v=XwNR8MpePcU
