@@ -2,7 +2,7 @@
 
 - Creamos el splash screen de la aplicación y lo implementamos.
 
-# Creación de Activividades y Fragments
+# Creación de Actividades y Fragments
 
 - Añadimos todas las actividades principales que tiene la aplicación: Loguearse, registrarse y el tablón.
 
