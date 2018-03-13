@@ -1,31 +1,13 @@
-Convención para la nomenclatura de los elementos del proyecto
-# Abreviaturas de componentes
+# Creación de la aplicación.
 
-* EditText `et`
-* TextView `tv`
-* Button `bt`
-* ImageButton `ib`
-* Checkbox `chk`
-* RadioButton `rb`
-* ToggleButton `tb`
-* Spinner `spn`
-* ListView `lv`
-* RecyclerView `rv`
-* CardView `cv`
-* ImageView `iv`
-* GalleryView `gv`
-* Menu `mnu`
-* LinearLayout `ll`
-* RelativeLayout `rl`
+Hemos desarrollado esta aplicación entre 3 personas: Jose, Eloy y Adrián, para el proyecto integrador de 2DAM 2017/2018 de la UEM.
 
-# Composición del ID del componente
-`[abreviatura]_[vista]_[descripción]`
-### Ejemplo:
-`bt_login_login` BOTON de la vista de LOGIN que realiza la función de LOGIN
+# Descripción de la aplicación.
 
-# Composición del nombre del fichero XML de la vista
-* Activity `activity_[nombre].xml`
-* Fragment `fragment_[nombre].xml`
-* Dialog `dialog_[nombre].xml`
-### Ejemplo:
-`activity_login.xml` Vista de tipo ACTIVITY para el LOGIN
+La aplicación está pensada para poder unirte a una o varias comunidades, donde los integrantes de ellas puedan ofrecer su ayuda o pedirla.
+
+Cada usuario puede participar en tantas comunidades como quiera o estás solo en una.
+
+# Evolución de la aplicación.
+
+Al principio del proyecto teniamos bastante claro como queriamos diseñar y desarrollar la aplicación aunque nos encontramos con problemas de tiempo a la hora de desarrollar el proyecto.
