@@ -16,6 +16,10 @@ Al principio del proyecto teniamos bastante claro como queriamos diseñar y desa
 
 <a href="http://ibb.co/m0HdvH"><img src="http://preview.ibb.co/krqyvH/logo_kakawe_transparencia.png" alt="logo_kakawe_transparencia" border="0"></a>
 
+# Pantalla Login
+
+<a href="http://ibb.co/m2x8Uc"><img src="http://preview.ibb.co/c2qj2x/Whats_App_Image_2018_03_13_at_18_52_17.jpg" alt="Whats_App_Image_2018_03_13_at_18_52_17" border="0"></a>
+
 # Video Promocional
 
 https://www.youtube.com/watch?v=XwNR8MpePcU
