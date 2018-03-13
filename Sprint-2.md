@@ -20,4 +20,4 @@
 
 - Extraemos diferentes estilos para los botones y campos de texto.
 
-- Desarrollo del tema principal de la aplicación, se cambian los colores que se habian pensado en el Moqup
+- Desarrollo del tema principal de la aplicación, se cambian los colores que se habian pensado en el Moqup, ya que pierden consistencia con el diseño de la aplicación en vivo.
