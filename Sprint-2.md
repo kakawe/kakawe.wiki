@@ -4,7 +4,7 @@
 
 # Creación de Activividades y Fragments
 
-- Añadimos todos los activities principales que tiene la aplicación: Loguearse, registrarse y el tablón.
+- Añadimos todas las actividades principales que tiene la aplicación: Loguearse, registrarse y el tablón.
 
 - Creamos los fragmentos de añadir y buscar comunidad.
 
@@ -17,3 +17,7 @@
 - Guardar una nueva comunidad con el usuario actual o unirse a una nueva.
 
 # Temas y estilos
+
+- Extraemos diferentes estilos para los botones y campos de texto.
+
+- Desarrollo del tema principal de la aplicación, se cambian los colores que se habian pensado en el Moqup
