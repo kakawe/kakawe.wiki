@@ -11,3 +11,5 @@ Cada usuario puede participar en tantas comunidades como quiera o estás solo en
 # Evolución de la aplicación.
 
 Al principio del proyecto teniamos bastante claro como queriamos diseñar y desarrollar la aplicación aunque nos encontramos con problemas de tiempo a la hora de desarrollar el proyecto.
+
+-# Launcher.
